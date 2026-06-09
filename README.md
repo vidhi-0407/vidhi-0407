@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Vidhi! 👋
 
-<!--
-**vidhi-0407/vidhi-0407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Web Developer interested in building full-stack web applications, working with frontends, and connecting them to databases.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack & Skills
+* **Frontend:** React, JavaScript, HTML5, CSS3
+* **Backend & Database:** PHP, MySQL
+* **Tools:** VS Code, Git, GitHub
+
+---
+
+### 📚 Learning & Focus Areas
+* Learning how to build responsive user interfaces.
+* Working with database-connected websites.
+
+---
+
+### 📂 Current Projects
+* 🛒 Building a shopping cart system connected to a MySQL database using PHP.
+* 🏥 Working on a web application project that manages doctor and patient data modules.
